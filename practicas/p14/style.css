@@ -31,6 +31,9 @@ a:hover {
 a:active {
     color:#F00;
 }
+a{
+  text-decoration: none;  
+}
 
 /* estilos para la sección de introducción */
 #intro {
@@ -91,6 +94,9 @@ a:active {
     font-size: 1em;
     text-transform: uppercase;
     color: #F26521;
+    border-top: 1px solid black;
+    border-left: 3px solid black;
+    padding-left: 1em;
 }
 
 /* estilos para el cuadro de testimonios */
