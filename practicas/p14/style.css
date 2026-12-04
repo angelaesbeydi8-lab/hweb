@@ -12,6 +12,7 @@ body {
     filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffa853', endColorstr='#fdf9bd',GradientType=0 );
     background-repeat: repeat-x;
     background-color: #fdf9bd; /* Navegadores antiguos */
+    margin: 0;
 }
 
 
@@ -33,7 +34,7 @@ a:active {
 }
 a{
   text-decoration: none; 
-  border-bottom: 1px dotted black; 
+  border-bottom: 1px dotted #F00; 
   padding-bottom: 0.1em;
 }
 
