@@ -3,12 +3,12 @@ body {
     font-size: 100%;
 
     /* degradado de fondo en la parte superior de la página, de http://www.colorzilla.com/gradient-editor/ */
-    background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
-    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffa853),color-stop(2%,#fdf9bd));
-    background: -webkit-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -o-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -ms-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
+    background: -moz-linear-gradient(top,  #b04949 0%, #fdf9bd 2%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#d89edc),color-stop(2%,#c3bf93));
+    background: -webkit-linear-gradient(top,  #ae48ac 0%,#fdf9bd 2%);
+    background: -o-linear-gradient(top,  #ef9adf 0%,#fdf9bd 2%);
+    background: -ms-linear-gradient(top,  #6c2a65 0%,#fdf9bd 2%);
+    background: linear-gradient(top,  #8eb1cf 0%,#fdf9bd 2%);
     filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffa853', endColorstr='#fdf9bd',GradientType=0 );
     background-repeat: repeat-x;
     background-color: #fdf9bd; /* Navegadores antiguos */
@@ -18,10 +18,10 @@ body {
 
 /* estilos de enlace */
 a:link {
-    color: #C00;
+    color: rgb(98, 40, 40);
 }
 a:visited {
-    color: #921A66;
+    color: #b16996;
 }
 a:focus {
     color: #921A66;
@@ -30,11 +30,11 @@ a:hover {
     color: #921A66;
 }
 a:active {
-    color:#F00;
+    color:rgb(116, 0, 0);
 }
 a{
   text-decoration: none; 
-  border-bottom: 1px dotted #F00; 
+  border-bottom: 1px dotted rgb(134, 74, 74); 
   padding-bottom: 0.1em;
 }
 
@@ -48,7 +48,7 @@ a{
     font-size: 1.2em;
     text-transform: uppercase;
     letter-spacing: .2em;
-    color: #f26521;
+    color: #b344df;
 }
 #intro p {
     font-family: Georgia, "Times New Roman", Times, serif;
@@ -74,13 +74,13 @@ a{
     color: #fff;
 }
 #nav ul a:focus {
-    color:#FC6
+    color:rgb(152, 105, 11)
 }
 #nav ul a:hover {
-    color: #fc6;
+    color: rgb(106, 188, 221);
 }
 #nav ul a:active {
-    color:#F00;
+    color:rgb(221, 98, 98);
 }
 
 /* estilos para la sección de productos */
@@ -88,7 +88,7 @@ a{
 #products {
     background-color: #FFF;
     line-height: 1.5em;
-    border: 3px double #FFBC53;
+    border: 3px double #5ea7b4;
     margin: 1em;
 }
 #products h2 {
@@ -100,7 +100,7 @@ a{
 #products h3 {
     font-size: 1em;
     text-transform: uppercase;
-    color: #F26521;
+    color: #e240d7;
     border-top: 1px solid black;
     border-left: 3px solid black;
     padding-left: 1em;
@@ -110,7 +110,7 @@ a{
 /* estilos para el cuadro de testimonios */
 
 #testimonials {
-    background: #FFBC53 url(images/ex-circle-corner.gif) no-repeat left top;
+    background: #dba6e4 url(images/ex-circle-corner.gif) no-repeat left top;
     font-size: .875em;
     line-height: 1.5;
     color: #633;
@@ -123,7 +123,7 @@ a{
 #testimonials h2 {
     font-size: 1em;
     text-transform: uppercase;
-    color: #F26521;
+    color: #cb32a5;
     letter-spacing: 3px;
 }
 
@@ -131,7 +131,7 @@ a{
 /* estilos varios */
 
 em { 
-    color: #F26521;
+    color: #eb21f2;
 }
 
 p#copyright {
